@@ -1,0 +1,41 @@
+# Code style for the project, checked with ruff (https://docs.astral.sh/ruff/).
+#
+#   ruff check .           find mistakes and unsorted imports
+#   ruff check . --fix     fix what can be fixed automatically
+#   ruff format .          format the code
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes: unused names, undefined names
+    "I",    # import order
+    "B",    # bugbear: likely bugs
+]
+ignore = [
+    "E402",  # scripts add their project folder to sys.path before importing it
+    "E731",  # short lambdas are fine
+    "B905",  # zip() without strict=: some zips pair lists of different lengths on purpose
+]
+
+[tool.ruff.lint.isort]
+known-first-party = [
+    "Environment", "RL_Algorithms", "GUI", "config", "adaptive", "multi_agent", "online_rl", "export_to_arduino",
+]
+
+[tool.pyright]
+# Where VS Code (Pylance) finds the project modules. The scripts add these folders to sys.path when they run.
+# Firefighting_RL_Software_Simulation and Hardware_Car/Simulation both have config, Environment and RL_Algorithms,
+# so each one looks only in its own folders.
+exclude = ["site", "**/__pycache__"]
+executionEnvironments = [
+    { root = "Hardware_Car/Simulation", extraPaths = ["Hardware_Car/Simulation", "Hardware_Car/Simulation/Experiments"] },
+    { root = ".", extraPaths = ["Firefighting_RL_Software_Simulation", "Bonus/Online_RL", "Bonus/Adaptive_Environment", "Bonus/Multi_Agent_RL"] },
+]
+
+[tool.ruff.format]
+quote-style = "double"

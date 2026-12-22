@@ -1,0 +1,13 @@
+# Conda environment for the project.
+#   conda env create -f conda-environment.yml
+#   conda activate firefighting-robot
+#   python Firefighting_RL_Software_Simulation/GUI/app.py
+name: firefighting-robot
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - -r requirements.txt

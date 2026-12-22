@@ -1,0 +1,40 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+.env
+
+# ---------- Editors and system files ----------
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- Local files that are not part of the project ----------
+*.zip
+
+
+# ---------- Videos (upload to YouTube or GitHub Releases instead) ----------
+*.mp4
+*.mov
+*.avi
+
+# ---------- Agents trained with seeds 1 and 2 (only to check that training is stable) ----------
+Firefighting_RL_Software_Simulation/results/training/other_seeds/
+
+# ---------- Generated documentation site (MkDocs builds it into site/) ----------
+site/
+
+# ---------- Arduino build output ----------
+*.hex
+*.elf
+build/

@@ -1,0 +1,6 @@
+level,success_at_fixed_level,episodes_spent_in_adaptive_run
+1,96.0,10
+2,99.0,10
+3,98.0,60
+4,65.0,250
+5,0.0,70
