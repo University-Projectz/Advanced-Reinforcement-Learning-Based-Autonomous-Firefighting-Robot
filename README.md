@@ -8,9 +8,9 @@ It searches a burning building it cannot fully see, puts out the fires with limi
 and returns to its station before the battery runs out. Nobody programmed the route:
 it learned it with reinforcement learning. The same idea also runs on a real Arduino car.
 
-[![Watch the demo video](docs/assets/images/demo_video.png)](https://youtu.be/ihOu6UpoRVM)
+https://github.com/user-attachments/assets/6c4e26fa-781f-4a27-8d73-d87bd334a009
 
-*Click the picture to watch the demo on YouTube.*
+*Watch it in full quality on [YouTube](https://youtu.be/ihOu6UpoRVM).*
 
 **📖 Full documentation: [university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/)**
 
