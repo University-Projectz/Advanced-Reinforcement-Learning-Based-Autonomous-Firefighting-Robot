@@ -36,7 +36,7 @@ Success over the same 300 test starts in the normal building, without random act
 | Double DQN | 98.3% | 147.9 | 65.5 |
 | **Ensemble** | 99% | **156.5** | **63.6** |
 
-The results in five modified buildings are in [Results](docs/results.md).
+The results in five modified buildings are in [Results](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/results/).
 
 ## Quick start
 
@@ -48,7 +48,7 @@ python Firefighting_RL_Software_Simulation/GUI/app.py
 ```
 
 The trained models come with the project, so no training is needed.
-More options, and the program of the real car, are in [Getting started](docs/getting-started.md).
+More options, and the program of the real car, are in [Getting started](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/getting-started/).
 
 ## Project structure
 
@@ -63,22 +63,22 @@ More options, and the program of the real car, are in [Getting started](docs/get
 
 | Page | |
 |---|---|
-| [Overview](docs/overview.md) | The story of the project |
-| [Environment](docs/environment.md) | States, actions, rewards and the challenging features |
-| [Algorithms](docs/algorithms.md) | How each agent learns |
-| [Ensemble](docs/ensemble.md) | How the three agents vote |
-| [Program (GUI)](docs/gui.md) | The modes and panels of the program |
-| [The real car](docs/real-car.md) | From simulation to Arduino |
+| [Overview](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/overview/) | The story of the project |
+| [Environment](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/environment/) | States, actions, rewards and the challenging features |
+| [Algorithms](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/algorithms/) | How each agent learns |
+| [Ensemble](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/ensemble/) | How the three agents vote |
+| [Program (GUI)](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/gui/) | The modes and panels of the program |
+| [The real car](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/real-car/) | From simulation to Arduino |
 
 ## The story
 
 Version 1 of this robot won **third place in Egypt** in the Free Style (Adult) category
-of the Robotics Championship Egypt 2025. [Read the story](docs/overview.md).
+of the Robotics Championship Egypt 2025. [Read the story](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/overview/).
 
 ## Acknowledgements
 
 Thank you to **Dr. Sameh Zarif**, **Dr. Noha Mohamed** and **Eng. Shams Ashraf**.
-[The people behind it](docs/overview.md#the-people-behind-it).
+[The people behind it](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/overview/#the-people-behind-it).
 
 ## Author
 
