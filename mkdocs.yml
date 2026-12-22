@@ -24,26 +24,25 @@ nav:
 
 theme:
   name: material
-  palette:  # colors are set in assets/stylesheets/extra.css
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/weather-night
-        name: Dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
+  palette:  # dark first: it is the default; colors are set in assets/stylesheets/extra.css
+    - scheme: slate
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-sunny
         name: Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
   font:
     text: Inter
     code: JetBrains Mono
+  logo: assets/images/logo.png
+  favicon: assets/images/favicon.png
   icon:
-    logo: material/fire
     repo: fontawesome/brands/github
   features:
     - navigation.sections

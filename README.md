@@ -12,6 +12,8 @@ it learned it with reinforcement learning. The same idea also runs on a real Ard
 
 *Click the picture to watch the demo on YouTube.*
 
+**📖 Full documentation: [university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/)**
+
 ## Highlights
 
 - **Our own Gymnasium environment** (`FireRescue-v0`): smoke, moving people, a wet floor,
