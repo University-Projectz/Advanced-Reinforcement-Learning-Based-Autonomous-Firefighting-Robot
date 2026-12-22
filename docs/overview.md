@@ -73,9 +73,11 @@ Just the three of us, the trophy, and the feeling that all of it had been worth 
   ![The three of us with the trophy](assets/images/team_with_trophy_2025.jpg){ width="440" }
 </figure>
 
-The Version 1 team: [Mina Wagih](https://www.linkedin.com/in/minawagihz/),
-[Youssef Hassan](https://www.linkedin.com/in/youssef-hassan-834201305/) and
-[Amr Alaa](https://www.linkedin.com/in/amr-abass-550532416/).
+Version 1 was built by a team of three, each one essential to it:
+
+**[Amr Alaa](https://www.linkedin.com/in/amr-abass-550532416/)** ·
+**[Mina Wagih](https://www.linkedin.com/in/minawagihz/)** ·
+**[Youssef Hassan](https://www.linkedin.com/in/youssef-hassan-834201305/)**
 
 ## Why reinforcement learning
 
