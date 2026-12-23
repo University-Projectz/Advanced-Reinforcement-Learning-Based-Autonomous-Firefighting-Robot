@@ -80,11 +80,11 @@ of the Robotics Championship Egypt 2025. [Read the story](https://university-pro
 Thank you to **Dr. Sameh Zarif**, **Dr. Noha Mohamed** and **Eng. Shams Ashraf**.
 [The people behind it](https://university-projectz.github.io/Advanced-Reinforcement-Learning-Based-Autonomous-Firefighting-Robot/overview/#the-people-behind-it).
 
-## Author
+## Authors
 
-**Mina Wagih**
-
-- GitHub: [MinaWagihz](https://github.com/MinaWagihz)
+| **Mina Wagih** | **Amr Alaa** |
+|:---:|:---:|
+| [GitHub: MinaWagihz](https://github.com/MinaWagihz) | [GitHub: Amor296](https://github.com/Amor296) |
 
 ## License
 
